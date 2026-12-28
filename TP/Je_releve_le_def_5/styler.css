@@ -1,6 +1,13 @@
 p input :checked{
   outline : 3px solid orange;
 }
-p input :focus{
-  border: 3px solid #e74c3c;
+p input :required{
+  border: 3px solid orange;
+}
+p input:read-only{
+  background-color: #dddddd;
+}
+p input : in-range{
+  background-color: #ffcccc;
+  color:  #e74c3c;
 }
