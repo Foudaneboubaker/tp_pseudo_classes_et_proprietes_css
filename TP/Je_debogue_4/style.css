@@ -1,0 +1,23 @@
+input::checked {
+outline: 2px solid green;
+}
+input:readonly {
+background-color: #e0e0e0
+color: gray;
+}
+input :required {
+border: 2px solid red;
+}
+
+/*  la ligne corrigée est: */
+
+input:checked {
+outline: 2px solid green;
+}
+input:readonly {
+background-color: #e0e0e0;
+color: gray;
+}
+input :required {
+border: 2px solid red;
+}

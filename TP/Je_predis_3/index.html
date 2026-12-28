@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Index — AGADIR·ATLAS</title>
+  <link rel="stylesheet" href="TP/Je_predis_3/stylep.css">
+</head>
+<body>
+  <input type="text"><br><br>
+  <input type="text" required><br><br>
+  <input type="number" min="1" max="10" value="15"><br><br>
+  <input type="text" value="A" readonly><br><br>
+</body>
+</html>
+
+<!--
+1. Quels champs auront un fond jaune ?
+ Les champs sans required
+2. Quel champ aura le texte rouge ?
+ Le champ numérique hors plage
+3. Le 4ᵉ champ sera-t-il jaune ou gris ? Justifie avec l’ordre des règles.
+ Gris (gray), car input:read-only est déclaré après input:optional
+4. Le champ obligatoire vide est-il :valid ou :invalid 
+:invalid.
+

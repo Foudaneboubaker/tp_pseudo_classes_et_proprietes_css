@@ -1,0 +1,12 @@
+input:optional { 
+  background-color: yellow;
+}
+input:required { 
+  border: 2px solid red; 
+}
+input:out-of-range { 
+  color: red; 
+}
+input:read-only { 
+  background-color: gray;
+}
